@@ -1,0 +1,415 @@
+
+
+
+.container-image-about{
+    /* background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1fYSfhq_jTMMJVCzFayf_HSyKBMLVAPMrg&s.jpg)no-repeat center center/cover; */
+      
+    background: url(https://stateline.org/wp-content/uploads/2023/09/school-start-times.jpg)no-repeat center center/cover;
+      position: relative;
+        width: 100%;
+  min-height: 550px;
+    z-index: 1;   /* put the image layer lower */
+     /* height: 50vh; */
+  /* width: 1550px; */
+    /* min-height: 550px; */
+    /* background-size: cover; */
+/* display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+.content-about {
+
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+.content-about h2 {
+    font-size: 6rem;
+    color: #fff;
+}
+
+
+@media screen and (max-width:768px) {
+.container-image{
+  /* width: 100%; */
+    /* min-height: 100%; */
+
+/* background-color: #fff; */
+}
+/* .content-about {
+    position: absolute;
+} */
+  .content-about h2 {
+        font-size: 4rem;
+        text-align: center;
+    }
+
+}
+
+
+
+.sect1aboutpar {
+  /* font-family: "Montserrat", sans-serif; */
+  /* width: 1200px; */
+  /* height: 250px; */
+  /* display: flex; */
+  /* margin: 40px 50px 30px 200px; */
+  background-color: rgb(55, 168, 11);
+
+  /* box-shadow: 3px 2px 5px rgb(172, 163, 163); */
+}
+
+
+
+.sect1about {
+  /* font-family: "Montserrat", sans-serif; */
+  /* width: 1200px; */
+  height: 250px;
+  /* display: flex; */
+  margin: 40px 50px 30px 200px;
+  background-color: rgb(55, 168, 11);
+
+  /* box-shadow: 3px 2px 5px rgb(172, 163, 163); */
+}
+
+.title-sec1-about {
+  /* width: 100px; */
+  text-align: right;
+  font-size: 28px;
+  font-weight: 500;
+  padding: 20px 90px 0px 0px;
+  color: rgb(55, 168, 11);
+  /* background-color: rgb(55, 168, 11); */
+  /* margin-bottom: 10px; */
+}
+
+.text-sec1-about {
+  /* width: 100px; */
+  text-align: right;
+  font-size: 18px;
+  /* font-weight: 500; */
+  padding: 30px 50px 0px 0px;
+  color: white;
+  /* margin-bottom: 10px; */
+}
+
+
+
+
+.sect2about {
+  /* font-family: "Montserrat", sans-serif; */
+  /* width: 1200px; */
+  min-height: 550px;
+  /* display: flex; */
+  /* margin: 40px 50px 30px 200px; */
+  /* margin-bottom: 190px; */
+  /* background-color: rgb(55, 168, 11); */
+
+  /* box-shadow: 3px 2px 5px rgb(172, 163, 163); */
+}
+
+.img1-title-description-about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  /* width: 300px; */
+  /* background-color: rgb(55, 168, 11); */
+}
+
+
+.img1-about-sec2-sch {
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  width: 700px;
+  
+  padding-top: 50px;
+  /* padding-left: 250px; */
+  /* margin: 0px 0px 0px 0px; */
+
+}
+
+.title-description-about {
+
+  /* display: block; */
+  width: 780px;
+  padding-bottom: 50px;
+  /* padding-left: 200px; */
+  /* background-color: rgb(55, 168, 11); */
+
+}
+
+.title-sec2-about {
+  /* width: 100px; */
+  text-align: right;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 0px 90px 0px 0px;
+  color: rgb(55, 168, 11);
+  /* background-color: rgb(55, 168, 11); */
+  /* margin-bottom: 10px; */
+}
+
+.text-sec2-about {
+  /* width: 100px; */
+  text-align: right;
+  font-size: 28px;
+  font-weight: 600;
+  padding: 0px 90px 0px 0px;
+  color: rgb(55, 168, 11);
+  /* background-color: rgb(55, 168, 11); */
+  /* margin-bottom: 10px; */
+}
+
+
+.description-sec2-about {
+  /* width: 100px; */
+  text-align: right;
+  font-size: 18px;
+  /* font-weight: 500; */
+  padding: 10px 50px 0px 0px;
+  color: black;
+  /* margin-bottom: 10px; */
+}
+
+@media screen and (max-width:768px) {
+  .sect2about {
+    /* order: -1; */
+    /* height: 630px; */
+margin-bottom: 50px;
+  }
+
+  .img1-title-description-about {
+    flex-direction: column;
+  }
+
+  .title-description-about {
+
+    /* display: block; */
+    /* width: 780px; */
+    width: 100%;
+    /* padding-bottom: 50px; */
+    padding-right: 20px;
+    /* background-color: rgb(55, 168, 11); */
+  }
+
+  .description-sec2-about {
+    /* width: 100px; */
+    /* text-align: right; */
+    font-size: 18px;
+    /* font-weight: 500; */
+    /* padding: 10px 50px 0px 0px; */
+    /* color: black; */
+    padding-right: 80px;
+
+    /* margin-bottom: 10px; */
+  }
+
+  .img1-about-sec2-sch {
+    width: 100%;
+
+    /* width: 700px; */
+    /* height: 250px; */
+
+    padding-top: 50px;
+
+
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+.section3 {
+  /* font-family: "Montserrat", sans-serif; */
+  /* display: flex; */
+  /* gap: 130px; */
+  /* width: 600px; */
+  min-height: 250px;
+  /* border: 1px solid black; */
+  /* display: flex; */
+  /* margin: 40px 50px 30px 200px; */
+  /* box-shadow: 3px 2px 5px rgb(172, 163, 163); */
+}
+
+.sect3about {
+  /* font-family: "Montserrat", sans-serif; */
+  display: flex;
+  justify-content: center;
+align-items: center;
+  /* gap: 130px; */
+  /* width: 1200px; */
+  min-height: 550px;
+  /* display: flex; */
+  /* margin: 240px 50px 30px 200px; */
+    background-color: rgb(145, 231, 110);
+
+  /* box-shadow: 3px 2px 5px rgb(172, 163, 163); */
+
+}
+
+
+.title-sec3-about {
+  /* width: 100px; */
+  text-align: right;
+  font-size: 20px;
+  font-weight: 500;
+  margin-right: 50px;
+  color: rgb(58, 46, 231);
+  /* margin-bottom: 10px; */
+}
+
+.text-sec3-about {
+  /* width: 100px; */
+  text-align: right;
+  /* font-size: 20px;
+font-weight: 500; */
+  /* margin-right: 40px; */
+  color: black;
+  /* margin-bottom: 10px; */
+}
+
+@media only screen and (max-width: 900px) {
+  .section3 {
+    /* width: 85%; */
+    min-height: 85%;
+    margin-left: 40px;
+  }
+
+  .sect3about {
+    /* width: 85%; */
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* .text-sec3-about {
+    font-size: 15px;
+  } */
+}
+
+
+
+  /* gap: 10px;
+  margin: 0px 0px 30px 0px; */
+.sect4-team-abouts{
+      min-height: 700px;
+
+
+}
+
+.title-text-sec3-abouts {
+    text-align: center;
+}
+.sect4about {
+  /* font-family: "Montserrat", sans-serif; */
+  display: flex;
+justify-content: center;
+align-items: center;
+  gap: 30px;
+  /* width: 1200px; */
+/* min-height: 700px; */
+  /* margin-top: 150px; */
+  /* display: flex; */
+  /* margin: 240px 50px 30px 200px; */
+  /* background-color: rgb(160, 233, 131); */
+  /* box-shadow: 3px 2px 5px rgb(172, 163, 163); */
+
+}
+.title-sec3-abouts {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 500;
+  padding: 80px 0px 20px 10px;
+  color: rgb(226, 75, 75);
+}
+
+.text-sec3-abouts p{
+  /* width: 100px; */
+  text-align: center;
+  font-size: 18px;
+  /* font-weight: 500; */
+  padding: 10px 0px 0px 0px;
+  margin-bottom: 120px;
+  color: black;
+  /* margin-bottom: 10px; */
+}
+
+.section4 {
+  /* font-family: "Montserrat", sans-serif; */
+  /* display: flex; */
+  /* gap: 130px; */
+  width: 400px;
+  min-height: 300px;
+  /* border: 1px solid black; */
+  /* display: flex; */
+  /* margin: 40px 50px 30px 200px; */
+  /* background-color: rgb(55, 168, 11); */
+  box-shadow: 3px 2px 4px rgb(172, 163, 163);
+}
+
+
+.title-sec3-about {
+  /* width: 100px; */
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  margin-right: 50px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: rgb(58, 46, 231);
+  /* margin-bottom: 10px; */
+}
+
+.text-sec3-about {
+  /* width: 100px; */
+  text-align: right;
+  /* font-size: 20px;
+font-weight: 500; */
+  /* margin-right: 40px; */
+  color: black;
+  /* margin-bottom: 10px; */
+}
+
+.img2-sect4-about-sch {
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  width: 100px;
+  height: 100px;
+  /* height: 250px; */
+  /* padding-top: 50px; */
+  /* padding-left: 250px; */
+  /* margin: 0px 0px 0px 0px; */
+  margin-top: -50px;
+  margin-left: 145px;
+  /* margin: -45px auto 0px 145px; */
+  border-radius: 50%;
+  border: 3px solid rgb(107, 224, 219);
+}
+
+@media only screen and (max-width: 900px) {
+  .sect4about{
+flex-direction: column;
+  gap: 50px;
+/* margin-top: 80px; */
+}
+.title-text-sec3-abouts {
+  width: 85%;
+
+}
+  .section4 {
+  width: 85%;
+  margin-bottom: 20px;
+}
+
+}
